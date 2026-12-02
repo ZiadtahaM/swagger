@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>swagger</title>
+<style>
+body{margin:0;background:#0d1117;color:#e6edf3;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
+main{max-width:860px;margin:0 auto;padding:48px 24px}
+h1{font-size:2rem;margin:0 0 8px}
+.desc{color:#9da7b3;font-size:1.1rem;margin:0 0 8px}
+.forknote{background:#1c2129;border:1px solid #30363d;border-radius:8px;padding:10px 14px;color:#9da7b3;font-size:.9rem;margin:16px 0}
+.forknote a{color:#6ea8fe}
+article{background:#161b22;border:1px solid #30363d;border-radius:10px;padding:24px 28px;margin-top:20px}
+article h1,article h2,article h3{margin-top:1.2em}
+article a{color:#6ea8fe}
+article img{max-width:100%}
+article pre{background:#0d1117;padding:12px;border-radius:8px;overflow-x:auto}
+article code{background:#1c2129;padding:2px 6px;border-radius:4px;font-size:.9em}
+article pre code{background:none;padding:0}
+footer{margin-top:28px;font-size:.95rem}
+footer a{color:#6ea8fe;text-decoration:none;border:1px solid #30363d;border-radius:8px;padding:10px 16px;display:inline-block}
+</style></head><body><main>
+<h1>swagger</h1>
+<p class="desc">OpenAPI (Swagger) module for Nest framework (node.js) :earth_americas:</p>
+<div class="forknote">This is a fork of <a href="https://github.com/nestjs/swagger">nestjs/swagger</a>, kept for reference and contributions. It is not an original project.</div>
+<article><p align="center">
+  <a href="http://nestjs.com/" rel="nofollow"><img src="https://camo.githubusercontent.com/c3b61b9bbd7eb0b737c4b0a3504a967d8eb652c93a56530a858cf9c17eeb5baf/68747470733a2f2f6e6573746a732e636f6d2f696d672f6c6f676f2d736d616c6c2e737667" width="120" alt="Nest Logo" data-canonical-src="https://nestjs.com/img/logo-small.svg" style="max-width: 100%;"></a>
+</p>
+<p align="center">A progressive <a href="http://nodejs.org" rel="nofollow">Node.js</a> framework for building efficient and scalable server-side applications.</p>
+<p align="center">
+  <a href="https://www.npmjs.com/~nestjscore" rel="nofollow"><img src="https://camo.githubusercontent.com/71c776d42b0ce2fdefa4899f01812ffbf74e060d1940703b3d6df3056ecb8215/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f762f406e6573746a732f636f72652e737667" alt="NPM Version" data-canonical-src="https://img.shields.io/npm/v/@nestjs/core.svg" style="max-width: 100%;"></a>
+  <a href="https://www.npmjs.com/~nestjscore" rel="nofollow"><img src="https://camo.githubusercontent.com/d2f6a8637495c14dcb09b1eeacbafeddc1815a1a5120436b0daf3fd091d689a0/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f6c2f406e6573746a732f636f72652e737667" alt="Package License" data-canonical-src="https://img.shields.io/npm/l/@nestjs/core.svg" style="max-width: 100%;"></a>
+  <a href="https://www.npmjs.com/~nestjscore" rel="nofollow"><img src="https://camo.githubusercontent.com/781f555e5f9b36f79124e95e31c1f426f6cb8670af7709b40df3fe12885e6c2d/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f406e6573746a732f636f72652e737667" alt="NPM Downloads" data-canonical-src="https://img.shields.io/npm/dm/@nestjs/core.svg" style="max-width: 100%;"></a>
+  <a href="https://circleci.com/gh/nestjs/nest" rel="nofollow"><img src="https://camo.githubusercontent.com/d026d93c5bcefe1bc10e92fc162ee3970d7c5b53625919c115f9a3ec2340f6c7/68747470733a2f2f696d672e736869656c64732e696f2f636972636c6563692f6275696c642f6769746875622f6e6573746a732f6e6573742f6d6173746572" alt="CircleCI" data-canonical-src="https://img.shields.io/circleci/build/github/nestjs/nest/master" style="max-width: 100%;"></a>
+  <a href="https://discord.gg/G7Qnnhy" rel="nofollow"><img src="https://camo.githubusercontent.com/4a98004a94543bf7d52e7c4602cf806e35dfdebe7f161fb8a0c3e7b6988ea69d/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f646973636f72642d6f6e6c696e652d627269676874677265656e2e737667" alt="Discord" data-canonical-src="https://img.shields.io/badge/discord-online-brightgreen.svg" style="max-width: 100%;"></a>
+  <a href="https://opencollective.com/nest#backer" rel="nofollow"><img src="https://camo.githubusercontent.com/84df2dea9ec219e77ed31d002f670662c2c447980264a37dd48306ecde1dd526/68747470733a2f2f6f70656e636f6c6c6563746976652e636f6d2f6e6573742f6261636b6572732f62616467652e737667" alt="Backers on Open Collective" data-canonical-src="https://opencollective.com/nest/backers/badge.svg" style="max-width: 100%;"></a>
+  <a href="https://opencollective.com/nest#sponsor" rel="nofollow"><img src="https://camo.githubusercontent.com/8e38ae99d438fc7fb587d46c9d8c97eca4537cd5eba968fbaa3f3f9e08cbb5f4/68747470733a2f2f6f70656e636f6c6c6563746976652e636f6d2f6e6573742f73706f6e736f72732f62616467652e737667" alt="Sponsors on Open Collective" data-canonical-src="https://opencollective.com/nest/sponsors/badge.svg" style="max-width: 100%;"></a>
+  <a href="https://paypal.me/kamilmysliwiec" rel="nofollow"><img src="https://camo.githubusercontent.com/192e4dbd7b8da2220d04d4bbdb42d20c9a5edd2c368e82d8150c13aac087b47e/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f446f6e6174652d50617950616c2d6463336435332e737667" data-canonical-src="https://img.shields.io/badge/Donate-PayPal-dc3d53.svg" style="max-width: 100%;"></a>
+  <a href="https://twitter.com/nestframework" rel="nofollow"><img src="https://camo.githubusercontent.com/b5595323af2888eddee3a59b056380fe06f39a4388a8cdc740dc7991a7e43a5a/68747470733a2f2f696d672e736869656c64732e696f2f747769747465722f666f6c6c6f772f6e6573746672616d65776f726b2e7376673f7374796c653d736f6369616c266c6162656c3d466f6c6c6f77" data-canonical-src="https://img.shields.io/twitter/follow/nestframework.svg?style=social&amp;label=Follow" style="max-width: 100%;"></a>
+</p>
+  
+<h2>Description</h2>
+<p><a href="https://www.openapis.org/" rel="nofollow">OpenAPI (Swagger)</a> module for <a href="https://github.com/nestjs/nest">Nest</a>.</p>
+<h2>Installation</h2>
+<div class="highlight highlight-source-shell"><pre class="notranslate">$ npm i --save @nestjs/swagger</pre></div>
+<h2>Quick Start</h2>
+<p><a href="https://docs.nestjs.com/openapi/introduction" rel="nofollow">Overview &amp; Tutorial</a></p>
+<h2>Support</h2>
+<p>Nest is an MIT-licensed open source project. It can grow thanks to the sponsors and support by the amazing backers. If you'd like to join them, please <a href="https://docs.nestjs.com/support" rel="nofollow">read more here</a>.</p>
+<h2>Stay in touch</h2>
+<ul>
+<li>Author - <a href="https://twitter.com/kammysliwiec" rel="nofollow">Kamil Myśliwiec</a></li>
+<li>Website - <a href="https://nestjs.com/" rel="nofollow">https://nestjs.com</a></li>
+<li>Twitter - <a href="https://twitter.com/nestframework" rel="nofollow">@nestframework</a></li>
+</ul>
+<h2>License</h2>
+<p>Nest is <a href="LICENSE">MIT licensed</a>.</p></article>
+<footer><a href="https://github.com/ZiadtahaM/swagger">View on GitHub</a></footer>
+</main></body></html>
